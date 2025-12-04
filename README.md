@@ -1,4 +1,4 @@
-# Medical Symptoms Prediction App
+# Medical Diagnosis Assistant
 
 A Streamlit web application that predicts medical conditions based on selected symptoms using machine learning.
 
